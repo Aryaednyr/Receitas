@@ -1,5 +1,5 @@
 # Fazer Exercicio em Grupo
 # Ingredientes
-# Ovos
-# Farinha de Trigo
-# cacau em pó
+# 1-Ovos
+# 250 gr Farinha de Trigo
+# 300 gr cacau em pó
